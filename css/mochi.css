@@ -125,6 +125,7 @@ button{font:inherit;color:inherit}
 :root[data-theme="dark"] .nombre-mochi{color:#FF6B5C}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .nombre-mochi{color:#FF6B5C}}
 .entrada{font-size:clamp(1.2rem,2.1vw,1.42rem);line-height:1.5;color:var(--tinta-suave);max-width:34em}
+.entrada-edad{margin-top:.7em;font-size:clamp(1.05rem,1.7vw,1.2rem);font-weight:700;color:var(--tinta)}
 .hero-apps{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
 .app-chip{--c:var(--rojo);--c-osc:var(--rojo-osc);display:flex;text-align:left;align-items:center;gap:12px;padding:10px 20px 10px 10px;border-radius:24px;text-decoration:none;color:var(--tinta);
   background:var(--tarjeta);border:3px solid color-mix(in srgb,var(--c) 55%,transparent);

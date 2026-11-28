@@ -1,6 +1,6 @@
 # Mochi — web de presentación
 
-Página de presentación de Mochi y de sus apps educativas para niños: Mochila de 2º, Mochi Dinosaurios y Mochi Historia.
+Página de presentación de Mochi y de sus apps educativas para niños: Mochi, Mochi Dinosaurios y Mochi Historia.
 
 Es una web estática: `index.html`, `css/`, `js/`, `img/`, `vid/`, `voz/` y `fonts/`. No necesita compilación ni hace peticiones a otros sitios. Se publica con GitHub Pages.
 
