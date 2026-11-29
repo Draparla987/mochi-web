@@ -121,6 +121,7 @@ button{font:inherit;color:inherit}
 .hero{position:relative;padding:clamp(8px,2vw,24px) 0 clamp(48px,7vw,96px)}
 .hero-rejilla{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(16px,4vw,56px)}
 .hero h1{margin-bottom:.32em}
+.hero-marca{font:800 1rem/1.2 var(--f-titulo);letter-spacing:.08em;text-transform:uppercase;color:var(--enlace);margin-bottom:.7em}
 .nombre-mochi{color:var(--rojo);text-shadow:0 3px 0 var(--rojo-osc),0 10px 18px rgba(184,50,42,.18)}
 :root[data-theme="dark"] .nombre-mochi{color:#FF6B5C}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .nombre-mochi{color:#FF6B5C}}
