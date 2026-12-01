@@ -449,8 +449,9 @@ button{font:inherit;color:inherit}
 .pie-enlaces{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0 0 14px;padding:0}
 .pie-enlaces a{display:inline-block;padding:9px 0;font:700 1.05rem/1.6 var(--f-titulo)}
 .pie-letras{font-size:.9rem}
-.pie-contacto{margin-bottom:10px;color:var(--tinta)}
-.pie-contacto a{font-weight:700;overflow-wrap:anywhere}
+.pie-aviso p{margin-top:clamp(24px,4vw,36px);padding-top:clamp(18px,3vw,26px);border-top:2px dashed var(--linea);text-align:center;color:var(--tinta);font-size:1.1rem;text-wrap:balance}
+.pie-aviso strong{font-family:var(--f-titulo);font-weight:800}
+.pie-aviso a{font-weight:700;overflow-wrap:anywhere}
 
 /* ---------- aparecer al bajar (solo movimiento, nunca oculta el contenido) ---------- */
 @media (prefers-reduced-motion: no-preference){
