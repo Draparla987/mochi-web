@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mochi Games — aprender jugando con Mochi</title>
-<meta name="description" content="Mochi Games: apps para aprender jugando con Mochi, una mochila roja de plastilina: Mochi Aprende, Mochi Dinosaurios y Mochi Historia. Para niños y niñas de Infantil y de los primeros cursos de Primaria; los demás cursos llegarán más adelante. Sin anuncios, sin registro y funcionan sin conexión.">
+<meta name="description" content="Mochi Games: apps para aprender jugando con Mochi, una mochila roja de plastilina: Mochi Aprende, Mochi Dinosaurios, Mochi Historia y Mochi Inventores. Para niños y niñas de Infantil y de los primeros cursos de Primaria; los demás cursos llegarán más adelante. Sin anuncios, sin registro y funcionan sin conexión.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FFF6E6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#17213F" media="(prefers-color-scheme: dark)">
@@ -17,7 +17,7 @@
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Mochi Games">
 <meta property="og:title" content="Mochi Games — aprender jugando con Mochi">
-<meta property="og:description" content="Mochi Games: apps para aprender jugando con Mochi, una mochila de plastilina con voz propia: Mochi Aprende, Mochi Dinosaurios y Mochi Historia. Para niños y niñas de Infantil y de los primeros cursos de Primaria; los demás cursos llegarán más adelante. Sin anuncios y funcionan sin conexión.">
+<meta property="og:description" content="Mochi Games: apps para aprender jugando con Mochi, una mochila de plastilina con voz propia: Mochi Aprende, Mochi Dinosaurios, Mochi Historia y Mochi Inventores. Para niños y niñas de Infantil y de los primeros cursos de Primaria; los demás cursos llegarán más adelante. Sin anuncios y funcionan sin conexión.">
 <meta property="og:image" content="https://mochigames.es/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,7 +68,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
     <div class="hero-texto">
       <p class="hero-marca">Mochi Games · apps para aprender jugando</p>
       <h1 id="t-hero">Hola, soy <span class="nombre-mochi">Mochi</span></h1>
-      <p class="entrada">Soy una mochila de plastilina y vivo dentro de apps para aprender jugando. Hay una para repasar lo del cole, otra para descubrir los dinosaurios y otra para viajar por la historia.</p>
+      <p class="entrada">Soy una mochila de plastilina y vivo dentro de apps para aprender jugando. Hay una para repasar lo del cole, otra para descubrir los dinosaurios, otra para viajar por la historia y otra para conocer los grandes inventos.</p>
       <p class="entrada entrada-edad">Son para niños y niñas de Infantil y de los primeros cursos de Primaria. Los demás cursos llegarán más adelante.</p>
       <div class="hero-apps">
         <a class="app-chip app-chip-rojo" href="#mochila">
@@ -82,6 +82,10 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <a class="app-chip app-chip-ocre" href="#historia">
           <img src="img/app-historia.webp" width="160" height="160" alt="">
           <span><strong>Mochi Historia</strong><small>De 6 a 10 años</small></span>
+        </a>
+        <a class="app-chip app-chip-anil" href="#inventores">
+          <img src="img/app-inventores.webp" width="160" height="160" alt="">
+          <span><strong>Mochi Inventores</strong><small>De 6 a 10 años</small></span>
         </a>
       </div>
       <ul class="sellos" aria-label="Lo básico">
@@ -147,6 +151,14 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <li>
           <img src="img/h-roma.webp" width="360" height="360" alt="Mochi con casco de legionario romano y penacho rojo" loading="lazy" decoding="async">
           <strong>De legionario</strong><span>En Mochi Historia</span>
+        </li>
+        <li>
+          <img src="img/i-inventor.webp" width="360" height="360" alt="Mochi con gafas de inventor en la frente y un cinturón de herramientas" loading="lazy" decoding="async">
+          <strong>De inventor</strong><span>En Mochi Inventores</span>
+        </li>
+        <li>
+          <img src="img/i-viajar.webp" width="360" height="360" alt="Mochi con gorro y gafas de aviador, bufanda blanca y un avión de papel" loading="lazy" decoding="async">
+          <strong>De aviador</strong><span>En Mochi Inventores</span>
         </li>
       </ul>
     </div>
@@ -401,6 +413,85 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <li class="pieza aparece" style="--c:var(--rojo)"><img src="img/h-roma.webp" width="360" height="360" alt="" loading="lazy" decoding="async"><div><strong>Roma</strong><span>Vestir al legionario, llevar el agua por el acueducto, correr en cuadriga y pagar con números romanos.</span></div></li>
       </ul>
     </article>
+
+    <!-- Mochi Inventores -->
+    <article class="app app-inventores" id="inventores" aria-labelledby="t-inventores">
+      <div class="app-rejilla">
+        <div class="app-texto aparece">
+          <div class="app-nombre">
+            <img src="img/app-inventores.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="t-inventores">Mochi Inventores</h3>
+              <p class="edad">De 6 a 10 años</p>
+            </div>
+          </div>
+          <p>Cuatro talleres para descubrir cómo funcionan los grandes inventos y quién los ideó, con Mochi disfrazado en cada uno. Se levanta una piedra con una palanca, se enciende una bombilla con pilas, se pilota un globo entre los vientos y se cuenta con un ábaco.</p>
+          <p>En muchos juegos hay que predecir o montar antes de probar. Cada partida da una pieza para «Mi museo», con su curiosidad y con quién la inventó.</p>
+          <ul class="datos" aria-label="En cifras">
+            <li><strong>4</strong> talleres</li>
+            <li><strong>24</strong> juegos</li>
+            <li><strong>76</strong> piezas de museo</li>
+            <li><strong>49</strong> personajes</li>
+          </ul>
+          <a class="boton boton-anil" href="https://draparla987.github.io/mochi-inventores/">
+            Abrir Mochi Inventores
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="visor aparece" data-visor>
+          <div class="ipad">
+            <div class="ipad-pantalla" id="visor-inventores" role="tabpanel" aria-label="Pantalla de Mochi Inventores">
+              <img class="visor-img" src="img/capturas/inventores-portada.webp" width="1600" height="1112" loading="lazy" decoding="async"
+                alt="Portada de Mochi Inventores: Mochi, con gafas de inventor y un cinturón de herramientas, dice «¡Hola, Leo!»; debajo, el botón «Mi museo» y las tarjetas de «Ruedas y máquinas» y «Luz y electricidad» con sus juegos.">
+            </div>
+          </div>
+          <p class="visor-pie" aria-live="polite">La portada: cuatro talleres, y en cada uno sus seis juegos.</p>
+          <div class="pestanas" role="tablist" aria-label="Pantallas de Mochi Inventores">
+            <button type="button" role="tab" aria-selected="true" aria-controls="visor-inventores"
+              data-src="img/capturas/inventores-portada.webp" data-src-oscuro="img/capturas/inventores-portada-oscuro.webp"
+              data-alt="Portada de Mochi Inventores: Mochi, con gafas de inventor y un cinturón de herramientas, dice «¡Hola, Leo!»; debajo, el botón «Mi museo» y las tarjetas de «Ruedas y máquinas» y «Luz y electricidad» con sus juegos."
+              data-pie="La portada: cuatro talleres, y en cada uno sus seis juegos.">Portada</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-inventores" tabindex="-1"
+              data-src="img/capturas/inventores-taller.webp"
+              data-alt="Pantalla del taller «Volar y viajar»: Mochi con gorro de aviador delante de un globo y unos veleros, y los juegos «Sigue la brújula», «¿Flota o se hunde?», «El globo», «¡Despega!», «¿Qué fue antes?» y «¿Quién lo inventó?»."
+              data-pie="Volar y viajar. En cada taller Mochi lleva su disfraz y cada juego tiene sus tres niveles.">Volar y viajar</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-inventores" tabindex="-1"
+              data-src="img/capturas/inventores-palanca.webp"
+              data-alt="Juego «Mueve la piedra»: una palanca con Mochi subido en un extremo y la piedra en el otro, y cinco sitios donde colocar el apoyo."
+              data-pie="«Mueve la piedra»: se elige dónde va el apoyo y después se empuja. Más adelante llegan las rampas y las poleas.">La palanca</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-inventores" tabindex="-1"
+              data-src="img/capturas/inventores-espejos.webp"
+              data-alt="Juego «Luz y espejos»: una cuadrícula con una linterna, un espejo inclinado y tres blancos, A, B y C."
+              data-pie="«Luz y espejos»: hay que decir a qué blanco llegará el rayo antes de encender la linterna.">Los espejos</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-inventores" tabindex="-1"
+              data-src="img/capturas/inventores-abaco.webp"
+              data-alt="Juego «El ábaco y los números»: un ábaco con 2 cuentas en las centenas, 5 en las decenas y 4 en las unidades, y tres respuestas: 254, 452 y 524."
+              data-pie="«El ábaco y los números»: leer el ábaco y sumar con él. Después, números romanos, mayas y egipcios.">El ábaco</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-inventores" tabindex="-1"
+              data-src="img/capturas/inventores-quien.webp"
+              data-alt="Juego «¿Quién lo inventó?»: el retrato de Karl Drais con dos pistas y tres inventos para elegir: la máquina de vapor, la bici sin pedales y el tornillo para subir agua."
+              data-pie="«¿Quién lo inventó?»: con las pistas de cada persona hay que descubrir qué hizo.">¿Quién lo inventó?</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-inventores" tabindex="-1"
+              data-src="img/capturas/inventores-museo.webp"
+              data-alt="«Mi museo»: «Tienes 33 de 76 piezas»; la sala de «Ruedas y máquinas» con la rueda, la rampa, la cuña, el molino de viento, el reloj mecánico y otras piezas, y algunas todavía en gris."
+              data-pie="«Mi museo»: cada partida da una pieza, con una curiosidad y con quién la inventó.">Mi museo</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-inventores" tabindex="-1"
+              data-src="img/capturas/inventores-personajes.webp"
+              data-alt="Pantalla «Elige tu personaje»: retratos de plastilina agrupados por talleres, entre ellos Arquímedes, Watt, Bertha Benz, Franklin, Hertha Ayrton y Torres Quevedo."
+              data-pie="Cada jugador elige su personaje: hay 49 inventoras e inventores.">Personajes</button>
+          </div>
+        </div>
+      </div>
+
+      <h4 class="piezas-titulo aparece">Sus cuatro talleres</h4>
+      <ul class="piezas piezas-inventores">
+        <li class="pieza aparece" style="--c:var(--naranja)"><img src="img/i-maquinas.webp" width="360" height="360" alt="" loading="lazy" decoding="async"><div><strong>Ruedas y máquinas</strong><span>Mover una piedra con palancas, rampas y poleas, hacer girar engranajes y montar una bicicleta.</span></div></li>
+        <li class="pieza aparece" style="--c:var(--amarillo)"><img src="img/i-luz.webp" width="360" height="360" alt="" loading="lazy" decoding="async"><div><strong>Luz y electricidad</strong><span>Encender la bombilla con pilas, mandar mensajes por telégrafo y llevar la luz con espejos.</span></div></li>
+        <li class="pieza aparece" style="--c:var(--cielo)"><img src="img/i-viajar.webp" width="360" height="360" alt="" loading="lazy" decoding="async"><div><strong>Volar y viajar</strong><span>Seguir la brújula, cargar el barco sin que se hunda, pilotar un globo y hacer despegar el avión y el cohete.</span></div></li>
+        <li class="pieza aparece" style="--c:var(--morado)"><img src="img/i-escribir.webp" width="360" height="360" alt="" loading="lazy" decoding="async"><div><strong>Escribir y contar</strong><span>Componer en la imprenta, contar con el ábaco, medir el tiempo y hablar en código.</span></div></li>
+      </ul>
+    </article>
   </div>
 </section>
 
@@ -445,11 +536,11 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
           </ol>
         </div>
         <div class="reto aparece">
-          <h4>Cuentos para escuchar <small>Mochi Dinosaurios</small></h4>
+          <h4>Mueve la piedra <small>Mochi Inventores</small></h4>
           <ol>
-            <li><span class="nivel n1">🌱 Normal</span>Mochi cuenta y después pregunta.</li>
-            <li><span class="nivel n2">🔥 Difícil</span>Preguntas de pensar y de ordenar lo que pasó.</li>
-            <li><span class="nivel n3">🚀 Experto</span>Se oye una sola vez. ¿Es verdad o es inventado?</li>
+            <li><span class="nivel n1">🌱 Normal</span>Coloca el apoyo de la palanca para levantar la piedra.</li>
+            <li><span class="nivel n2">🔥 Difícil</span>Rampas y poleas.</li>
+            <li><span class="nivel n3">🚀 Experto</span>El balancín, las cuerdas y las rampas, con números.</li>
           </ol>
         </div>
       </div>
@@ -460,7 +551,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
       <div class="bloque-texto aparece">
         <h3>Estrellas, trofeos y cromos</h3>
         <p>En cada juego se ganan hasta 3 estrellas (5 en «Leer cada día»). Con todas las estrellas de una asignatura o sección llega su trofeo, con un vídeo de Mochi celebrándolo.</p>
-        <p>Con todas las del nivel Difícil se gana el Trofeo de fuego, y con las del Experto, el Trofeo galáctico. Además, los aciertos dan cromos: los animales del álbum de Conocimiento del medio y los 49 cromos de «Mi dinopedia», cada uno con su ficha. En Mochi Historia, cada partida da una pieza para «Mi museo»: son 60, cada una con su curiosidad.</p>
+        <p>Con todas las del nivel Difícil se gana el Trofeo de fuego, y con las del Experto, el Trofeo galáctico. Además, los aciertos dan cromos: los animales del álbum de Conocimiento del medio y los 49 cromos de «Mi dinopedia», cada uno con su ficha. En Mochi Historia y en Mochi Inventores, cada partida da una pieza para «Mi museo»: son 60 y 76, cada una con su curiosidad.</p>
       </div>
       <ul class="trofeos">
         <li class="trofeo aparece" style="--c:var(--amarillo)">
@@ -593,7 +684,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <li class="garantia aparece">
           <svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M39 39l15 15" stroke-width="9"/><path d="M39 39l15 15" stroke="#FF8A2A" stroke-width="4"/><circle cx="27" cy="27" r="16" fill="#FFFFFF"/><path d="M19 27l6 6 10-11" stroke="#3C962F" stroke-width="4"/></g></svg>
           <h3>Datos comprobados</h3>
-          <p>Lo que se cuenta de los dinosaurios y de la historia está contrastado. Cuando la ciencia todavía duda, Mochi lo dice.</p>
+          <p>Lo que se cuenta de los dinosaurios, de la historia y de los inventos está contrastado. Cuando la ciencia todavía duda, Mochi lo dice.</p>
         </li>
       </ul>
       <figure class="patio aparece">
@@ -640,7 +731,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
           </ol>
         </div>
       </div>
-      <div class="moviles moviles-3 aparece">
+      <div class="moviles moviles-4 aparece">
         <div class="movil">
           <div class="movil-pantalla"><img src="img/mochila-movil-600.webp" width="600" height="1298" alt="Mochi Aprende en un móvil: Mochi saluda «¡Hola, Leo!» y debajo están las tarjetas de Lengua y Mates" loading="lazy" decoding="async"></div>
         </div>
@@ -650,12 +741,16 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <div class="movil">
           <div class="movil-pantalla"><img src="img/historia-movil-600.webp" width="600" height="1298" alt="Mochi Historia en un móvil: el saludo «¡Hola, Leo!», el botón «Mi museo» y la tarjeta de la Prehistoria con sus juegos" loading="lazy" decoding="async"></div>
         </div>
+        <div class="movil">
+          <div class="movil-pantalla"><img src="img/inventores-movil-600.webp" width="600" height="1298" alt="Mochi Inventores en un móvil: el saludo «¡Hola, Leo!», el botón «Mi museo» y la tarjeta de «Ruedas y máquinas» con sus juegos" loading="lazy" decoding="async"></div>
+        </div>
       </div>
     </div>
     <div class="abrir-apps aparece">
       <a class="boton boton-rojo" href="https://draparla987.github.io/mochila-2/">Abrir Mochi Aprende</a>
       <a class="boton boton-verde" href="https://draparla987.github.io/mochi-dinosaurios/">Abrir Mochi Dinosaurios</a>
       <a class="boton boton-ocre" href="https://draparla987.github.io/mochi-historia/">Abrir Mochi Historia</a>
+      <a class="boton boton-anil" href="https://draparla987.github.io/mochi-inventores/">Abrir Mochi Inventores</a>
     </div>
   </div>
 </section>
@@ -670,7 +765,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
     <div class="faq">
       <details class="aparece">
         <summary>¿Para qué edad son?</summary>
-        <p>Mochi Aprende es para niños y niñas de Infantil y de los primeros cursos de Primaria; los demás cursos llegarán más adelante. Mochi Dinosaurios es para niños y niñas de 5 a 9 años: en el nivel Normal todo se escucha, así que sirve aunque aún no lean bien. Mochi Historia es para niños y niñas de 6 a 10 años.</p>
+        <p>Mochi Aprende es para niños y niñas de Infantil y de los primeros cursos de Primaria; los demás cursos llegarán más adelante. Mochi Dinosaurios es para niños y niñas de 5 a 9 años: en el nivel Normal todo se escucha, así que sirve aunque aún no lean bien. Mochi Historia y Mochi Inventores son para niños y niñas de 6 a 10 años.</p>
       </details>
       <details class="aparece">
         <summary>¿Hace falta internet?</summary>
@@ -682,7 +777,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
       </details>
       <details class="aparece">
         <summary>¿Pueden jugar varios niños en el mismo iPad?</summary>
-        <p>Sí. Cada uno crea su jugador con su nombre y un dibujo (en Mochi Dinosaurios, la cara de un dinosaurio; en Mochi Historia, un personaje de la historia) y tiene sus propias estrellas.</p>
+        <p>Sí. Cada uno crea su jugador con su nombre y un dibujo (en Mochi Dinosaurios, la cara de un dinosaurio; en Mochi Historia, un personaje de la historia; en Mochi Inventores, una inventora o un inventor) y tiene sus propias estrellas.</p>
       </details>
       <details class="aparece">
         <summary>¿Cómo paso las estrellas a otro iPad?</summary>
@@ -697,8 +792,8 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <p>Porque el dispositivo está en modo oscuro: las apps lo siguen solas. Para verla clara, basta con cambiarlo en los ajustes del iPad, en «Pantalla y brillo».</p>
       </details>
       <details class="aparece">
-        <summary>¿Los datos de los dinosaurios y de la historia son correctos?</summary>
-        <p>Están contrastados (noviembre de 2026) y los mapas usan datos geográficos reales. Las fechas más antiguas son aproximadas. Cuando la ciencia todavía duda, Mochi lo dice.</p>
+        <summary>¿Los datos de los dinosaurios, de la historia y de los inventos son correctos?</summary>
+        <p>Están contrastados (noviembre y diciembre de 2026) y los mapas usan datos geográficos reales. Las fechas más antiguas son aproximadas. Cuando la ciencia todavía duda, Mochi lo dice. Y cuando un invento no tiene un inventor claro, o lo lograron varias personas a la vez, también.</p>
       </details>
       <details class="aparece">
         <summary>¿Es lo mismo que una app de la tienda?</summary>
@@ -713,12 +808,11 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
   <div class="envoltura pronto-rejilla">
     <div class="pronto-texto aparece">
       <h2 id="t-pronto">Próximamente</h2>
-      <p>Después de los dinosaurios y de la historia vendrán más Mochis. Estos son los siguientes de la lista, aunque todavía están dentro del huevo: es un plan, sin fechas.</p>
+      <p>Después de los dinosaurios, de la historia y de los inventos vendrán más Mochis. Estos son los siguientes de la lista, aunque todavía están dentro del huevo: es un plan, sin fechas.</p>
     </div>
-    <ul class="pronto-huevos">
+    <ul class="pronto-huevos pronto-huevos-2">
       <li class="aparece"><span class="huevo-quieto"><img src="img/huevo-naranja.webp" width="240" height="240" alt="" loading="lazy" decoding="async"></span><strong><small>Mochi</small> Cuerpo humano</strong></li>
       <li class="aparece"><span class="huevo-quieto"><img src="img/huevo-azul.webp" width="240" height="240" alt="" loading="lazy" decoding="async"></span><strong><small>Mochi</small> Geografía</strong></li>
-      <li class="aparece"><span class="huevo-quieto"><img src="img/huevo-morado.webp" width="240" height="240" alt="" loading="lazy" decoding="async"></span><strong><small>Mochi</small> Inventores</strong></li>
     </ul>
   </div>
 </section>
@@ -734,6 +828,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <li><a href="https://draparla987.github.io/mochila-2/">Mochi Aprende</a></li>
         <li><a href="https://draparla987.github.io/mochi-dinosaurios/">Mochi Dinosaurios</a></li>
         <li><a href="https://draparla987.github.io/mochi-historia/">Mochi Historia</a></li>
+        <li><a href="https://draparla987.github.io/mochi-inventores/">Mochi Inventores</a></li>
         <li><a href="#inicio">Volver arriba</a></li>
       </ul>
       <p class="pie-redes">Síguenos en <a href="https://www.youtube.com/@mochigames_es" rel="me">YouTube</a> y en <a href="https://www.instagram.com/mochigames.es/" rel="me">Instagram</a>.</p>
