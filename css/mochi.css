@@ -129,15 +129,18 @@ button{font:inherit;color:inherit}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .nombre-mochi{color:#FF6B5C}}
 .entrada{font-size:clamp(1.2rem,2.1vw,1.42rem);line-height:1.5;color:var(--tinta-suave);max-width:34em}
 .entrada-edad{margin-top:.7em;font-size:clamp(1.05rem,1.7vw,1.2rem);font-weight:700;color:var(--tinta)}
-.hero-apps{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
-.app-chip{--c:var(--rojo);--c-osc:var(--rojo-osc);display:flex;text-align:left;align-items:center;gap:12px;padding:10px 20px 10px 10px;border-radius:24px;text-decoration:none;color:var(--tinta);
-  background:var(--tarjeta);border:3px solid color-mix(in srgb,var(--c) 55%,transparent);
+/* las cuatro apps, en dos y dos: misma anchura y un toque del color de cada app */
+.hero-apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;margin-top:28px;max-width:600px}
+.app-chip{--c:var(--rojo);--c-osc:var(--rojo-osc);position:relative;display:flex;text-align:left;align-items:center;gap:11px;min-width:0;padding:11px 12px 11px 11px;border-radius:26px;text-decoration:none;color:var(--tinta);
+  background:linear-gradient(135deg,color-mix(in srgb,var(--c) 16%,var(--tarjeta)) 0%,var(--tarjeta) 72%);border:3px solid color-mix(in srgb,var(--c) 55%,transparent);
   box-shadow:0 6px 0 color-mix(in srgb,var(--c) 70%,var(--tinta) 0%),0 14px 24px -10px var(--sombra);transition:transform .15s ease}
 .app-chip:hover{transform:translateY(-3px) rotate(-.6deg)}
-.app-chip:focus-visible{border-radius:24px}
-.app-chip img{width:56px;height:56px;border-radius:16px}
-.app-chip strong{display:block;font:800 1.2rem/1.1 var(--f-titulo)}
-.app-chip small{display:block;font-size:.95rem;color:var(--tinta-suave)}
+.app-chip:nth-child(2n):hover{transform:translateY(-3px) rotate(.6deg)}
+.app-chip:focus-visible{border-radius:26px}
+.app-chip img{flex:none;width:58px;height:58px;border-radius:17px;box-shadow:0 3px 0 color-mix(in srgb,var(--c) 45%,transparent)}
+.app-chip span{flex:1;min-width:0}
+.app-chip strong{display:block;font:800 1.1rem/1.1 var(--f-titulo);white-space:nowrap}
+.app-chip small{display:block;margin-top:3px;font-size:.92rem;line-height:1.25;color:var(--tinta-suave)}
 .app-chip-verde{--c:var(--hierba)}
 .app-chip-ocre{--c:var(--ocre)}
 .app-chip-anil{--c:var(--anil)}
@@ -521,6 +524,15 @@ button{font:inherit;color:inherit}
   .hero-texto{text-align:center}
   .entrada{margin-inline:auto}
   .hero-apps,.sellos{justify-content:center}
+  .hero-apps{margin-inline:auto}
+}
+/* donde la ficha queda estrecha (tableta con dos columnas y móvil), en vertical: dibujo arriba y nombre debajo */
+@media (max-width:1100px) and (min-width:861px),(max-width:560px){
+  .hero-apps{gap:14px 12px}
+  .app-chip{flex-direction:column;justify-content:flex-start;text-align:center;gap:8px;padding:14px 8px 16px;border-radius:24px}
+  .app-chip img{width:68px;height:68px;border-radius:20px}
+  .app-chip strong{font-size:1.05rem;white-space:normal}
+  .app-chip small{font-size:.86rem}
 }
 @media (max-width:700px){
   body{font-size:1.06rem}
@@ -544,7 +556,6 @@ button{font:inherit;color:inherit}
   .app{padding:20px 16px 24px;border-radius:28px}
   .armario ul{grid-template-columns:repeat(2,1fr)}
   .boton{width:100%}
-  .app-chip{width:100%}
   .moviles{gap:12px}
   .movil{width:calc(50% - 6px);padding:6px;border-radius:30px}
   .moviles-3 .movil{width:calc(33.333% - 6px);padding:5px;border-radius:24px}
