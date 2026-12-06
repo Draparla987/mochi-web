@@ -119,6 +119,26 @@ button{font:inherit;color:inherit}
   html:not(.js) .menu ul{flex-wrap:wrap;justify-content:flex-end}
 }
 
+/* ---------- aviso de Navidad (temporal: hasta el 8 de enero de 2027) ---------- */
+.aviso-navidad{position:relative;z-index:1;padding:4px 0 clamp(8px,1.6vw,16px)}
+.aviso-navidad-caja{display:flex;align-items:center;gap:14px 20px;padding:14px 16px 14px 18px;border-radius:var(--radio);
+  background:#FFF0C9;border:2px solid #EBC274;
+  background:color-mix(in srgb,var(--amarillo) 26%,var(--tarjeta));border:2px solid color-mix(in srgb,var(--amarillo-osc) 45%,transparent);
+  box-shadow:0 5px 0 color-mix(in srgb,var(--amarillo-osc) 55%,transparent),0 14px 24px -14px var(--sombra)}
+.aviso-navidad-estrella{width:42px;height:42px;flex:none;fill:var(--amarillo);stroke:var(--amarillo-osc);stroke-width:1.5;stroke-linejoin:round}
+.aviso-navidad-estrella ellipse{fill:#fff;stroke:none;opacity:.7}
+.aviso-navidad-texto{flex:1;font-size:1.1rem;line-height:1.4}
+.aviso-navidad-texto strong{font:800 1.28rem/1.2 var(--f-titulo);display:block}
+.aviso-navidad-boton{flex:none;font-size:1.08rem;min-height:48px;padding:.6em 1.15em .55em}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .aviso-navidad-caja{background:var(--tarjeta);border-color:color-mix(in srgb,var(--amarillo) 70%,transparent)}}
+:root[data-theme="dark"] .aviso-navidad-caja{background:var(--tarjeta);border-color:color-mix(in srgb,var(--amarillo) 70%,transparent)}
+@media (max-width:700px){
+  .aviso-navidad-caja{flex-wrap:wrap;padding:14px}
+  .aviso-navidad-estrella{width:34px;height:34px;align-self:flex-start}
+  .aviso-navidad-texto{flex-basis:calc(100% - 54px)}
+  .aviso-navidad-boton{width:100%}
+}
+
 /* ---------- hero: Mochi saluda ---------- */
 .hero{position:relative;padding:clamp(8px,2vw,24px) 0 clamp(48px,7vw,96px)}
 .hero-rejilla{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(16px,4vw,56px)}

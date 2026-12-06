@@ -62,6 +62,20 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
 
 <main id="contenido">
 
+<!-- ============ AVISO DE NAVIDAD: se oculta solo a partir del 8 de enero de 2027 (quitarlo entonces del HTML) ============ -->
+<aside class="aviso-navidad" id="aviso-navidad" aria-labelledby="t-navidad">
+  <div class="envoltura">
+    <div class="aviso-navidad-caja">
+      <svg class="aviso-navidad-estrella" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4l4.6 10 10.9 1.2-8.1 7.4 2.3 10.7L20 27.8l-9.7 5.5 2.3-10.7-8.1-7.4L15.4 14z"/><ellipse cx="16.5" cy="15.5" rx="3" ry="2"/></svg>
+      <p class="aviso-navidad-texto"><strong id="t-navidad">Estas Navidades, todo Mochi es gratis hasta Reyes.</strong> Lo que tu peque consiga, se queda.</p>
+      <a class="boton boton-cielo aviso-navidad-boton" href="#instalar">Cómo ponerla en el iPad nuevo</a>
+    </div>
+  </div>
+</aside>
+<script>
+(function(){if(Date.now()>=Date.parse('2027-01-08T00:00:00+01:00')){var a=document.getElementById('aviso-navidad');if(a)a.remove();}})();
+</script>
+
 <!-- ============ CABECERA: Mochi saluda ============ -->
 <section class="hero" id="inicio" aria-labelledby="t-hero">
   <div class="envoltura hero-rejilla">
