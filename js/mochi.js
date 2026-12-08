@@ -69,9 +69,9 @@
     mochi.addEventListener('animationend', e => { if (e.animationName === 'salta') mochi.classList.remove('salta'); });
   }
 
-  /* ---------- el valle: cada dinosaurio dice su nombre ---------- */
-  const valle = $('#valle');
-  if (valle) {
+  /* ---------- las franjas (el valle, el mapa, el viaje y los talleres): cada figura dice su nombre ---------- */
+  const valles = $$('.valle');
+  valles.forEach(valle => {
     $$('.vdino', valle).forEach(d => {
       d.setAttribute('aria-label', d.dataset.voz ? 'Mochi: oír su saludo' : `${d.dataset.nombre}: ver su nombre`);
       let t = 0;
@@ -83,7 +83,7 @@
       });
       d.addEventListener('animationend', e => { if (e.animationName === 'dino-salta') d.classList.remove('salta'); });
     });
-  }
+  });
 
   /* ---------- huevos que se abren ---------- */
   $$('.huevo').forEach(h => h.addEventListener('click', () => {
@@ -134,7 +134,7 @@
   const videos = $$('video[data-src]');
   if (!('IntersectionObserver' in window)) {
     $$('.aparece').forEach(e => e.classList.add('visto'));
-    if (valle) valle.classList.add('visto');
+    valles.forEach(v => v.classList.add('visto'));
     videos.forEach(v => { v.src = v.dataset.src; v.controls = true; });
     return;
   }
@@ -142,7 +142,7 @@
     entradas.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visto'); ver.unobserve(e.target); } });
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
   $$('.aparece').forEach(e => ver.observe(e));
-  if (valle) ver.observe(valle);
+  valles.forEach(v => ver.observe(v));
 
   /* los vídeos de premio solo se descargan cuando se ven, y se paran al salir */
   const vio = new IntersectionObserver(entradas => {

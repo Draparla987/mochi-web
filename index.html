@@ -186,7 +186,30 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
       <h2 id="t-apps">Las apps de Mochi</h2>
       <p>Son páginas web que se instalan en el iPad o en el móvil como una app: se abren desde su icono, a pantalla completa, y funcionan sin conexión.</p>
     </header>
+  </div>
 
+  <!-- el mapa de Mochi Aprende: franja ancha, con animales que se pueden tocar -->
+  <div class="valle-franja" role="group" aria-labelledby="t-mapa">
+    <div class="valle valle-mapa">
+      <picture>
+        <source media="(max-width: 700px)" srcset="img/franjas/mapa-ancho-1100.webp">
+        <img class="valle-fondo" src="img/franjas/mapa-ancho.webp" width="1672" height="752" alt="" loading="lazy" decoding="async">
+      </picture>
+      <div class="mapa-dentro">
+      <button class="vdino" type="button" style="--x:28;--b:58;--hh:17;--xm:28;--bm:58;--hhm:21" data-nombre="Morsa"><img src="img/franjas/a-morsa.webp" width="256" height="256" alt="" loading="lazy" decoding="async"><span class="vnombre">Morsa · América del Norte</span></button>
+      <button class="vdino" type="button" style="--x:30;--b:36;--hh:17;--xm:30;--bm:36;--hhm:21" data-nombre="Guacamayo"><img src="img/franjas/a-loro.webp" width="256" height="256" alt="" loading="lazy" decoding="async"><span class="vnombre">Guacamayo · América del Sur</span></button>
+      <button class="vdino" type="button" style="--x:41.5;--b:67;--hh:19;--xm:41.5;--bm:66;--hhm:23" data-nombre="Lince ibérico"><img src="img/franjas/a-lince.webp" width="320" height="320" alt="" loading="lazy" decoding="async"><span class="vnombre">Lince ibérico · Europa</span></button>
+      <button class="vdino" type="button" style="--x:50;--b:38;--hh:19;--xm:50;--bm:38;--hhm:23" data-nombre="Jirafa"><img src="img/franjas/a-jirafa.webp" width="256" height="256" alt="" loading="lazy" decoding="async"><span class="vnombre">Jirafa · África</span></button>
+      <button class="vdino" type="button" style="--x:73;--b:58;--hh:17;--xm:73;--bm:58;--hhm:21" data-nombre="Panda"><img src="img/franjas/a-panda.webp" width="256" height="256" alt="" loading="lazy" decoding="async"><span class="vnombre">Panda · Asia</span></button>
+      <button class="vdino" type="button" style="--x:82;--b:25;--hh:17;--xm:82;--bm:25;--hhm:21" data-nombre="Koala"><img src="img/franjas/a-koala.webp" width="256" height="256" alt="" loading="lazy" decoding="async"><span class="vnombre">Koala · Oceanía</span></button>
+      <button class="vdino" type="button" style="--x:52;--b:6;--hh:16;--xm:52;--bm:6;--hhm:20" data-nombre="Pingüino"><img src="img/franjas/a-pinguino.webp" width="256" height="256" alt="" loading="lazy" decoding="async"><span class="vnombre">Pingüino · Antártida</span></button>
+      <button class="vdino vmochi" type="button" style="--x:9;--b:2;--hh:44;--xm:9;--bm:2;--hhm:40" data-nombre="Mochi" data-voz="hola"><img src="img/franjas/m-explora.webp" width="440" height="440" alt="" loading="lazy" decoding="async"><span class="vnombre">¡Hola!</span></button>
+      </div>
+      <p class="valle-bocadillo" id="t-mapa">El mapa de Mochi Aprende. <span>Toca un animal.</span></p>
+    </div>
+  </div>
+
+  <div class="envoltura">
     <!-- Mochi Aprende, la app general -->
     <article class="app app-mochila" id="mochila" aria-labelledby="t-mochila">
       <div class="app-rejilla">
@@ -349,7 +372,26 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <li class="pieza aparece" style="--c:var(--rosa)"><img src="img/d-cuentos.webp" width="200" height="200" alt="" loading="lazy" decoding="async"><div><strong>Cuentos de Mochi</strong><span>Seis cuentos para escuchar y nueve para leer, con preguntas para pensar.</span><em class="huevo-marca"><img src="img/huevo-naranja.webp" width="240" height="240" alt="" loading="lazy" decoding="async">Sale del huevo naranja</em></div></li>
       </ul>
     </article>
+  </div>
 
+  <!-- El viaje en el tiempo de Mochi Historia.: franja ancha con cuatro escenas -->
+  <div class="valle-franja" role="group" aria-labelledby="t-viaje">
+    <div class="valle valle-paneles valle-viaje">
+      <div class="paneles" aria-hidden="true">
+        <img src="img/franjas/h-prehistoria.webp" width="760" height="760" alt="" loading="lazy" decoding="async" style="--op:30%">
+        <img src="img/franjas/h-egipto.webp" width="760" height="760" alt="" loading="lazy" decoding="async" style="--op:55%">
+        <img src="img/franjas/h-grecia.webp" width="760" height="760" alt="" loading="lazy" decoding="async" style="--op:35%">
+        <img src="img/franjas/h-roma.webp" width="760" height="760" alt="" loading="lazy" decoding="async" style="--op:70%">
+      </div>
+      <button class="vdino vmochi-lugar" type="button" style="--x:12.5;--b:3;--hh:44;--xm:25;--bm:51.5;--hhm:22" data-nombre="Prehistoria"><img src="img/franjas/m-prehistoria.webp" width="440" height="440" alt="" loading="lazy" decoding="async"><span class="vnombre">Prehistoria</span></button>
+      <button class="vdino vmochi-lugar" type="button" style="--x:37.5;--b:3;--hh:44;--xm:75;--bm:51.5;--hhm:22" data-nombre="Egipto"><img src="img/franjas/m-egipto.webp" width="440" height="440" alt="" loading="lazy" decoding="async"><span class="vnombre">Egipto</span></button>
+      <button class="vdino vmochi-lugar" type="button" style="--x:62.5;--b:3;--hh:44;--xm:25;--bm:1.5;--hhm:22" data-nombre="Grecia"><img src="img/franjas/m-grecia.webp" width="440" height="440" alt="" loading="lazy" decoding="async"><span class="vnombre">Grecia</span></button>
+      <button class="vdino vmochi-lugar" type="button" style="--x:87.5;--b:3;--hh:44;--xm:75;--bm:1.5;--hhm:22" data-nombre="Roma"><img src="img/franjas/m-roma.webp" width="440" height="440" alt="" loading="lazy" decoding="async"><span class="vnombre">Roma</span></button>
+      <p class="valle-bocadillo" id="t-viaje">El viaje en el tiempo de Mochi Historia. <span>Toca a Mochi.</span></p>
+    </div>
+  </div>
+
+  <div class="envoltura">
     <!-- Mochi Historia -->
     <article class="app app-historia" id="historia" aria-labelledby="t-historia">
       <div class="app-rejilla">
@@ -427,7 +469,26 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <li class="pieza aparece" style="--c:var(--rojo)"><img src="img/h-roma.webp" width="360" height="360" alt="" loading="lazy" decoding="async"><div><strong>Roma</strong><span>Vestir al legionario, llevar el agua por el acueducto, correr en cuadriga y pagar con números romanos.</span></div></li>
       </ul>
     </article>
+  </div>
 
+  <!-- Los talleres de Mochi Inventores.: franja ancha con cuatro escenas -->
+  <div class="valle-franja" role="group" aria-labelledby="t-talleres">
+    <div class="valle valle-paneles valle-talleres">
+      <div class="paneles" aria-hidden="true">
+        <img src="img/franjas/i-maquinas.webp" width="760" height="760" alt="" loading="lazy" decoding="async" style="--op:40%">
+        <img src="img/franjas/i-luz.webp" width="760" height="760" alt="" loading="lazy" decoding="async" style="--op:45%">
+        <img src="img/franjas/i-viajar.webp" width="760" height="760" alt="" loading="lazy" decoding="async" style="--op:50%">
+        <img src="img/franjas/i-escribir.webp" width="760" height="760" alt="" loading="lazy" decoding="async" style="--op:45%">
+      </div>
+      <button class="vdino vinvento" type="button" style="--x:12.5;--b:7;--hh:30;--xm:25;--bm:54;--hhm:16" data-nombre="Ruedas y máquinas"><img src="img/franjas/o-engranajes.webp" width="300" height="300" alt="" loading="lazy" decoding="async"><span class="vnombre">Ruedas y máquinas</span></button>
+      <button class="vdino vinvento" type="button" style="--x:37.5;--b:7;--hh:30;--xm:75;--bm:54;--hhm:16" data-nombre="Luz y electricidad"><img src="img/franjas/o-bombilla.webp" width="300" height="300" alt="" loading="lazy" decoding="async"><span class="vnombre">Luz y electricidad</span></button>
+      <button class="vdino vinvento" type="button" style="--x:62.5;--b:7;--hh:30;--xm:25;--bm:4;--hhm:16" data-nombre="Volar y viajar"><img src="img/franjas/o-brujula.webp" width="300" height="300" alt="" loading="lazy" decoding="async"><span class="vnombre">Volar y viajar</span></button>
+      <button class="vdino vinvento" type="button" style="--x:87.5;--b:7;--hh:30;--xm:75;--bm:4;--hhm:16" data-nombre="Escribir y contar"><img src="img/franjas/o-maquinaescribir.webp" width="300" height="300" alt="" loading="lazy" decoding="async"><span class="vnombre">Escribir y contar</span></button>
+      <p class="valle-bocadillo" id="t-talleres">Los talleres de Mochi Inventores. <span>Toca un invento.</span></p>
+    </div>
+  </div>
+
+  <div class="envoltura">
     <!-- Mochi Inventores -->
     <article class="app app-inventores" id="inventores" aria-labelledby="t-inventores">
       <div class="app-rejilla">
