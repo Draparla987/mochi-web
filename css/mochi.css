@@ -328,6 +328,9 @@ button{font:inherit;color:inherit}
 :root[data-theme="dark"] .paneles img{filter:brightness(.84) saturate(.95)}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .paneles img{filter:brightness(.84) saturate(.95)}}
 .vinvento{filter:drop-shadow(0 0 14px rgba(255,255,255,.9)) drop-shadow(0 10px 6px rgba(30,30,60,.3))}
+/* figura pegada al borde derecho: su nombre se abre hacia dentro */
+.vdino.nom-der .vnombre{left:auto;right:0;transform:translate(0,8px) scale(.8);transform-origin:100% 100%}
+.vdino.nom-der.dice .vnombre{transform:translate(0,0) scale(1)}
 @keyframes dino-respira{50%{transform:translateX(-50%) scale(1.012,1.03)}}
 @keyframes vuela{0%,100%{transform:translate(-50%,0) rotate(-3deg)}50%{transform:translate(-36%,-7%) rotate(4deg)}}
 @keyframes llega{0%{transform:translate(160%,-70%) rotate(-14deg) scale(.75)}100%{transform:none}}
