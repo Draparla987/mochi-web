@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mochi Games — aprender jugando con Mochi</title>
-<meta name="description" content="Mochi Games: apps para aprender jugando con Mochi, una mochila roja de plastilina: Mochi Aprende, Mochi Dinosaurios, Mochi Historia, Mochi Inventores y Mochi Cuerpo humano. Para niños y niñas de Infantil y de los primeros cursos de Primaria; los demás cursos llegarán más adelante. Sin anuncios, sin registro y funcionan sin conexión.">
+<meta name="description" content="Mochi Games: apps para aprender jugando con Mochi, una mochila roja de plastilina: Mochi Aprende, Mochi Dinosaurios, Mochi Historia, Mochi Inventores, Mochi Cuerpo humano y Mochi Geografía. Para niños y niñas de Infantil y de los primeros cursos de Primaria; los demás cursos llegarán más adelante. Sin anuncios, sin registro y funcionan sin conexión.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FFF6E6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#17213F" media="(prefers-color-scheme: dark)">
@@ -17,7 +17,7 @@
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Mochi Games">
 <meta property="og:title" content="Mochi Games — aprender jugando con Mochi">
-<meta property="og:description" content="Mochi Games: apps para aprender jugando con Mochi, una mochila de plastilina con voz propia: Mochi Aprende, Mochi Dinosaurios, Mochi Historia, Mochi Inventores y Mochi Cuerpo humano. Para niños y niñas de Infantil y de los primeros cursos de Primaria; los demás cursos llegarán más adelante. Sin anuncios y funcionan sin conexión.">
+<meta property="og:description" content="Mochi Games: apps para aprender jugando con Mochi, una mochila de plastilina con voz propia: Mochi Aprende, Mochi Dinosaurios, Mochi Historia, Mochi Inventores, Mochi Cuerpo humano y Mochi Geografía. Para niños y niñas de Infantil y de los primeros cursos de Primaria; los demás cursos llegarán más adelante. Sin anuncios y funcionan sin conexión.">
 <meta property="og:image" content="https://mochigames.es/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,7 +68,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
     <div class="hero-texto">
       <p class="hero-marca">Mochi Games · apps para aprender jugando</p>
       <h1 id="t-hero">Hola, soy <span class="nombre-mochi">Mochi</span></h1>
-      <p class="entrada">Soy una mochila de plastilina y vivo dentro de apps para aprender jugando. Hay una para repasar lo del cole, otra para descubrir los dinosaurios, otra para viajar por la historia, otra para conocer los grandes inventos y otra para descubrir cómo es el cuerpo por dentro.</p>
+      <p class="entrada">Soy una mochila de plastilina y vivo dentro de apps para aprender jugando. Hay una para repasar lo del cole, otra para descubrir los dinosaurios, otra para viajar por la historia, otra para conocer los grandes inventos, otra para descubrir cómo es el cuerpo por dentro y otra para recorrer el mundo con mapas de verdad.</p>
       <p class="entrada entrada-edad">Son para niños y niñas de Infantil y de los primeros cursos de Primaria. Los demás cursos llegarán más adelante.</p>
       <div class="hero-apps">
         <a class="app-chip app-chip-rojo" href="#mochila">
@@ -90,6 +90,10 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <a class="app-chip app-chip-coral" href="#cuerpo">
           <img src="img/app-cuerpo.webp" width="160" height="160" alt="">
           <span><strong>Mochi Cuerpo humano</strong><small>De 5 a 9 años</small></span>
+        </a>
+        <a class="app-chip app-chip-turquesa" href="#geografia">
+          <img src="img/app-geografia.webp" width="160" height="160" alt="">
+          <span><strong>Mochi Geografía</strong><small>De 5 a 9 años</small></span>
         </a>
       </div>
       <ul class="sellos" aria-label="Lo básico">
@@ -679,6 +683,107 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
       </ul>
     </article>
   </div>
+
+  <!-- Las cinco secciones de Mochi Geografía: franja ancha con cinco escenas de sus puzzles -->
+  <div class="valle-franja" role="group" aria-labelledby="t-secciones-geografia">
+    <div class="valle valle-paneles valle-geografia">
+      <div class="paneles" aria-hidden="true">
+        <img src="img/franjas/g-orientarse.webp" width="760" height="760" alt="" loading="lazy" decoding="async" style="--op:45%">
+        <img src="img/franjas/g-banderas.webp" width="760" height="760" alt="" loading="lazy" decoding="async" style="--op:40%">
+        <img src="img/franjas/g-mundo.webp" width="760" height="760" alt="" loading="lazy" decoding="async" style="--op:38%">
+        <img src="img/franjas/g-espana.webp" width="760" height="760" alt="" loading="lazy" decoding="async" style="--op:50%">
+        <img src="img/franjas/g-relieve.webp" width="760" height="760" alt="" loading="lazy" decoding="async" style="--op:62%">
+      </div>
+      <button class="vdino vorgano" type="button" style="--x:14;--b:3;--hh:30;--xm:24;--bm:51.5;--hhm:21" data-nombre="Mapas y brújula"><img src="img/franjas/av-g-brujula.webp" width="192" height="192" alt="" loading="lazy" decoding="async"><span class="vnombre">Mapas y brújula</span></button>
+      <button class="vdino vorgano" type="button" style="--x:34;--b:3;--hh:30;--xm:57;--bm:51.5;--hhm:21" data-nombre="Banderas"><img src="img/franjas/av-g-arcoiris.webp" width="192" height="192" alt="" loading="lazy" decoding="async"><span class="vnombre">Banderas</span></button>
+      <button class="vdino vorgano" type="button" style="--x:54;--b:3;--hh:30;--xm:88;--bm:51.5;--hhm:21" data-nombre="Países y capitales"><img src="img/franjas/av-g-globo.webp" width="192" height="192" alt="" loading="lazy" decoding="async"><span class="vnombre">Países y capitales</span></button>
+      <button class="vdino vorgano" type="button" style="--x:74;--b:3;--hh:30;--xm:33;--bm:1.5;--hhm:21" data-nombre="España"><img src="img/franjas/av-g-sol.webp" width="192" height="192" alt="" loading="lazy" decoding="async"><span class="vnombre">España</span></button>
+      <button class="vdino vorgano nom-der" type="button" style="--x:93;--b:3;--hh:30;--xm:85;--bm:1.5;--hhm:21" data-nombre="Ríos y montañas"><img src="img/franjas/av-g-montana.webp" width="192" height="192" alt="" loading="lazy" decoding="async"><span class="vnombre">Ríos y montañas</span></button>
+      <p class="valle-bocadillo" id="t-secciones-geografia">Las cinco secciones de Mochi Geografía. <span>Toca a un personaje.</span></p>
+    </div>
+  </div>
+
+  <div class="envoltura">
+    <!-- Mochi Geografía -->
+    <article class="app app-geografia" id="geografia" aria-labelledby="t-geografia">
+      <div class="app-rejilla">
+        <div class="app-texto aparece">
+          <div class="app-nombre">
+            <img src="img/app-geografia.webp" width="160" height="160" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="t-geografia">Mochi Geografía</h3>
+              <p class="edad">De 5 a 9 años</p>
+            </div>
+          </div>
+          <p>Cinco secciones para recorrer el mundo con Mochi viajera. Se monta el mapa de España, se pintan banderas de memoria, se buscan los países de las postales de Mochi y se dibuja con el dedo por dónde baja cada río.</p>
+          <p>Los mapas no están dibujados a mano ni con inteligencia artificial: salen de los datos del Instituto Geográfico Nacional y de Natural Earth, y las banderas son las oficiales. Cada partida da un sello para «Mi pasaporte», con su curiosidad.</p>
+          <ul class="datos" aria-label="En cifras">
+            <li><strong>5</strong> secciones</li>
+            <li><strong>25</strong> juegos</li>
+            <li><strong>81</strong> sellos</li>
+            <li><strong>84</strong> banderas</li>
+          </ul>
+          <a class="boton boton-turquesa" href="https://draparla987.github.io/mochi-geografia/">
+            Abrir Mochi Geografía
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="visor aparece" data-visor>
+          <div class="ipad">
+            <div class="ipad-pantalla" id="visor-geografia" role="tabpanel" aria-label="Pantalla de Mochi Geografía">
+              <img class="visor-img" src="img/capturas/geo-portada.webp" width="1600" height="1112" loading="lazy" decoding="async"
+                alt="Portada de Mochi Geografía: Mochi viajera, con sombrero de paja, cámara y una postal, dice «¡Hola, Leo!»; al lado, el botón «Mi pasaporte», y debajo las tarjetas de «Mapas y brújula» y «Banderas» con sus juegos.">
+            </div>
+          </div>
+          <p class="visor-pie" aria-live="polite">La portada: cinco secciones y los puzzles, cada una con sus juegos.</p>
+          <div class="pestanas" role="tablist" aria-label="Pantallas de Mochi Geografía">
+            <button type="button" role="tab" aria-selected="true" aria-controls="visor-geografia"
+              data-src="img/capturas/geo-portada.webp" data-src-oscuro="img/capturas/geo-portada-oscuro.webp"
+              data-alt="Portada de Mochi Geografía: Mochi viajera, con sombrero de paja, cámara y una postal, dice «¡Hola, Leo!»; al lado, el botón «Mi pasaporte», y debajo las tarjetas de «Mapas y brújula» y «Banderas» con sus juegos."
+              data-pie="La portada: cinco secciones y los puzzles, cada una con sus juegos.">Portada</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-geografia" tabindex="-1"
+              data-src="img/capturas/geo-seccion.webp"
+              data-alt="Pantalla de «Banderas»: Mochi viajera y los juegos «Pinta la bandera», «Banderas gemelas», «El detective de banderas» y «El puerto de las banderas», con sus estrellas."
+              data-pie="Banderas. Cada juego tiene sus tres niveles, y los difíciles piden pensar un paso más.">Banderas</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-geografia" tabindex="-1"
+              data-src="img/capturas/geo-espana.webp"
+              data-alt="Juego «Monta España»: el mapa de España con parte de las comunidades ya en su sitio y, al lado, las piezas que faltan: Asturias, Navarra, Galicia, Illes Balears, País Vasco, Ceuta y Andalucía."
+              data-pie="«Monta España»: cada comunidad tiene su forma de verdad, sacada de los datos del Instituto Geográfico Nacional.">Monta España</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-geografia" tabindex="-1"
+              data-src="img/capturas/geo-bandera.webp"
+              data-alt="Juego «Pinta la bandera»: «Ahora píntala de memoria»; una bandera en blanco de tres franjas, ocho colores para elegir y, debajo, «Bandera de Austria»."
+              data-pie="«Pinta la bandera»: se mira un momento y después se pinta de memoria.">Pinta la bandera</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-geografia" tabindex="-1"
+              data-src="img/capturas/geo-postales.webp"
+              data-alt="Juego «La vuelta al mundo»: una postal de Mochi dice «¡Hola! Estoy oyendo el Big Ben, la gran campana del reloj de una torre de Londres», y al lado está el mapamundi para elegir primero el continente."
+              data-pie="«La vuelta al mundo»: Mochi manda una postal y hay que encontrar desde qué país la escribe.">Las postales</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-geografia" tabindex="-1"
+              data-src="img/capturas/geo-rio.webp"
+              data-alt="Juego «¿Por dónde va el río?»: el mapa del relieve de la Península y la consigna «El río Tajo. Dibuja con el dedo el camino del río, desde la gota hasta la marca del mar»."
+              data-pie="«¿Por dónde va el río?»: se dibuja el río con el dedo y una gota baja por el camino; si tiene que subir, se para.">El río</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-geografia" tabindex="-1"
+              data-src="img/capturas/geo-rumbo.webp"
+              data-alt="Juego «Rumbo al tesoro»: un mar en cuadrícula con el barco y una X roja, y los botones Norte, Sur, Este y Oeste para programar la ruta."
+              data-pie="«Rumbo al tesoro»: se programa la ruta del barco con los puntos cardinales y después se zarpa.">Rumbo al tesoro</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="visor-geografia" tabindex="-1"
+              data-src="img/capturas/geo-pasaporte.webp"
+              data-alt="«Mi pasaporte»: «Tienes 15 de 81 sellos»; la parte de «Mapas y brújula» con sellos como la rosa de los vientos, la brújula, la escala, la leyenda y el ecuador, y dos todavía sin ganar."
+              data-pie="«Mi pasaporte»: cada partida da un sello, con una curiosidad y un dato para los mayores.">Mi pasaporte</button>
+          </div>
+        </div>
+      </div>
+
+      <h4 class="piezas-titulo aparece">Sus cinco secciones</h4>
+      <ul class="piezas piezas-geografia">
+        <li class="pieza aparece" style="--c:var(--naranja)"><img src="img/g-brujula.webp" width="256" height="256" alt="" loading="lazy" decoding="async"><div><strong>Mapas y brújula</strong><span>Llevar el barco al tesoro con los puntos cardinales, leer el plano de un pueblo, montar el mundo, descubrir paisajes y girar el globo.</span></div></li>
+        <li class="pieza aparece" style="--c:var(--rosa)"><img src="img/g-arcoiris.webp" width="256" height="256" alt="" loading="lazy" decoding="async"><div><strong>Banderas</strong><span>Pintar banderas de memoria, encontrar las gemelas, resolver las pistas y mandar cada barco a su muelle.</span></div></li>
+        <li class="pieza aparece" style="--c:var(--cielo)"><img src="img/g-globo.webp" width="256" height="256" alt="" loading="lazy" decoding="async"><div><strong>Países y capitales</strong><span>Buscar los países de las postales de Mochi, poner las capitales, montar Europa y comparar el tamaño de los países.</span></div></li>
+        <li class="pieza aparece" style="--c:var(--rojo)"><img src="img/g-sol.webp" width="256" height="256" alt="" loading="lazy" decoding="async"><div><strong>España</strong><span>Montar el mapa de las comunidades, poner las capitales, seguir las postales de Mochi y conocer los mares de sus costas.</span></div></li>
+        <li class="pieza aparece" style="--c:var(--hierba)"><img src="img/g-montana.webp" width="256" height="256" alt="" loading="lazy" decoding="async"><div><strong>Ríos y montañas</strong><span>Dibujar por dónde baja cada río, colocar las cordilleras, leer los colores del relieve y montar un paisaje de plastilina.</span></div></li>
+      </ul>
+    </article>
+  </div>
 </section>
 
 <!-- ============ CÓMO FUNCIONA ============ -->
@@ -737,7 +842,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
       <div class="bloque-texto aparece">
         <h3>Estrellas, trofeos y cromos</h3>
         <p>En cada juego se ganan hasta 3 estrellas (5 en «Leer cada día»). Con todas las estrellas de una asignatura o sección llega su trofeo, con un vídeo de Mochi celebrándolo.</p>
-        <p>Con todas las del nivel Difícil se gana el Trofeo de fuego, y con las del Experto, el Trofeo galáctico. Además, los aciertos dan cromos: los animales del álbum de Conocimiento del medio y los 49 cromos de «Mi dinopedia», cada uno con su ficha. En Mochi Historia y en Mochi Inventores, cada partida da una pieza para «Mi museo»: son 60 y 76, cada una con su curiosidad. En Mochi Cuerpo humano da una lámina para «Mi atlas del cuerpo»: son 86.</p>
+        <p>Con todas las del nivel Difícil se gana el Trofeo de fuego, y con las del Experto, el Trofeo galáctico. Además, los aciertos dan cromos: los animales del álbum de Conocimiento del medio y los 49 cromos de «Mi dinopedia», cada uno con su ficha. En Mochi Historia y en Mochi Inventores, cada partida da una pieza para «Mi museo»: son 60 y 76, cada una con su curiosidad. En Mochi Cuerpo humano da una lámina para «Mi atlas del cuerpo»: son 86. Y en Mochi Geografía, un sello para «Mi pasaporte»: son 81.</p>
       </div>
       <ul class="trofeos">
         <li class="trofeo aparece" style="--c:var(--amarillo)">
@@ -870,7 +975,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <li class="garantia aparece">
           <svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M39 39l15 15" stroke-width="9"/><path d="M39 39l15 15" stroke="#FF8A2A" stroke-width="4"/><circle cx="27" cy="27" r="16" fill="#FFFFFF"/><path d="M19 27l6 6 10-11" stroke="#3C962F" stroke-width="4"/></g></svg>
           <h3>Datos comprobados</h3>
-          <p>Lo que se cuenta de los dinosaurios, de la historia, de los inventos y del cuerpo está contrastado. Cuando la ciencia todavía duda, Mochi lo dice.</p>
+          <p>Lo que se cuenta de los dinosaurios, de la historia, de los inventos, del cuerpo y de la geografía está contrastado. Cuando la ciencia todavía duda, Mochi lo dice.</p>
         </li>
       </ul>
       <figure class="patio aparece">
@@ -917,7 +1022,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
           </ol>
         </div>
       </div>
-      <div class="moviles moviles-4 moviles-5 aparece">
+      <div class="moviles moviles-4 moviles-5 moviles-6 aparece">
         <div class="movil">
           <div class="movil-pantalla"><img src="img/mochila-movil-600.webp" width="600" height="1298" alt="Mochi Aprende en un móvil: Mochi saluda «¡Hola, Leo!» y debajo están las tarjetas de Lengua y Mates" loading="lazy" decoding="async"></div>
         </div>
@@ -933,6 +1038,9 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <div class="movil">
           <div class="movil-pantalla"><img src="img/cuerpo-movil-600.webp" width="600" height="1298" alt="Mochi Cuerpo humano en un móvil: Mochi, con bata y fonendo, saluda «¡Hola, Leo!», con los botones «Mi atlas» y «Lupa de rayos X» y la tarjeta de «Huesos y músculos»" loading="lazy" decoding="async"></div>
         </div>
+        <div class="movil">
+          <div class="movil-pantalla"><img src="img/geografia-movil-600.webp" width="600" height="1298" alt="Mochi Geografía en un móvil: Mochi viajera saluda «¡Hola, Leo!», con el botón «Mi pasaporte» y la tarjeta de «Mapas y brújula» con sus juegos" loading="lazy" decoding="async"></div>
+        </div>
       </div>
     </div>
     <div class="abrir-apps aparece">
@@ -941,6 +1049,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
       <a class="boton boton-ocre" href="https://draparla987.github.io/mochi-historia/">Abrir Mochi Historia</a>
       <a class="boton boton-anil" href="https://draparla987.github.io/mochi-inventores/">Abrir Mochi Inventores</a>
       <a class="boton boton-coral" href="https://draparla987.github.io/mochi-cuerpo-humano/">Abrir Mochi Cuerpo humano</a>
+      <a class="boton boton-turquesa" href="https://draparla987.github.io/mochi-geografia/">Abrir Mochi Geografía</a>
     </div>
   </div>
 </section>
@@ -955,7 +1064,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
     <div class="faq">
       <details class="aparece">
         <summary>¿Para qué edad son?</summary>
-        <p>Mochi Aprende es para niños y niñas de Infantil y de los primeros cursos de Primaria; los demás cursos llegarán más adelante. Mochi Dinosaurios es para niños y niñas de 5 a 9 años: en el nivel Normal todo se escucha, así que sirve aunque aún no lean bien. Mochi Historia y Mochi Inventores son para niños y niñas de 6 a 10 años, y Mochi Cuerpo humano, de 5 a 9.</p>
+        <p>Mochi Aprende es para niños y niñas de Infantil y de los primeros cursos de Primaria; los demás cursos llegarán más adelante. Mochi Dinosaurios es para niños y niñas de 5 a 9 años: en el nivel Normal todo se escucha, así que sirve aunque aún no lean bien. Mochi Historia y Mochi Inventores son para niños y niñas de 6 a 10 años, y Mochi Cuerpo humano y Mochi Geografía, de 5 a 9.</p>
       </details>
       <details class="aparece">
         <summary>¿Hace falta internet?</summary>
@@ -967,7 +1076,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
       </details>
       <details class="aparece">
         <summary>¿Pueden jugar varios niños en el mismo iPad?</summary>
-        <p>Sí. Cada uno crea su jugador con su nombre y un dibujo (en Mochi Dinosaurios, la cara de un dinosaurio; en Mochi Historia, un personaje de la historia; en Mochi Inventores, una inventora o un inventor; en Mochi Cuerpo humano, una parte del cuerpo con cara) y tiene sus propias estrellas.</p>
+        <p>Sí. Cada uno crea su jugador con su nombre y un dibujo (en Mochi Dinosaurios, la cara de un dinosaurio; en Mochi Historia, un personaje de la historia; en Mochi Inventores, una inventora o un inventor; en Mochi Cuerpo humano, una parte del cuerpo con cara; en Mochi Geografía, algo de la geografía con cara, como un volcán o una brújula) y tiene sus propias estrellas.</p>
       </details>
       <details class="aparece">
         <summary>¿Cómo paso las estrellas a otro iPad?</summary>
@@ -982,27 +1091,14 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <p>Porque el dispositivo está en modo oscuro: las apps lo siguen solas. Para verla clara, basta con cambiarlo en los ajustes del iPad, en «Pantalla y brillo».</p>
       </details>
       <details class="aparece">
-        <summary>¿Los datos de los dinosaurios, de la historia, de los inventos y del cuerpo son correctos?</summary>
-        <p>Están contrastados (noviembre y diciembre de 2026) y los mapas usan datos geográficos reales. Las fechas más antiguas son aproximadas. Cuando la ciencia todavía duda, Mochi lo dice. Y cuando un invento no tiene un inventor claro, o lo lograron varias personas a la vez, también. Lo del cuerpo humano está simplificado para niños, pero sin mitos: la sangre nunca es azul y la lengua no tiene un mapa de sabores.</p>
+        <summary>¿Los datos de los dinosaurios, de la historia, de los inventos, del cuerpo y de la geografía son correctos?</summary>
+        <p>Están contrastados (noviembre y diciembre de 2026) y los mapas usan datos geográficos reales. Las fechas más antiguas son aproximadas. Cuando la ciencia todavía duda, Mochi lo dice. Y cuando un invento no tiene un inventor claro, o lo lograron varias personas a la vez, también. Lo del cuerpo humano está simplificado para niños, pero sin mitos: la sangre nunca es azul y la lengua no tiene un mapa de sabores. Los mapas de Mochi Geografía salen de los datos del Instituto Geográfico Nacional y de Natural Earth, y sus banderas son las oficiales.</p>
       </details>
       <details class="aparece">
         <summary>¿Es lo mismo que una app de la tienda?</summary>
         <p>Se usa igual: tiene su icono y se abre a pantalla completa. La diferencia es que se instala desde el navegador, sin pasar por ninguna tienda.</p>
       </details>
     </div>
-  </div>
-</section>
-
-<!-- ============ PRÓXIMAMENTE ============ -->
-<section class="seccion pronto" id="pronto" aria-labelledby="t-pronto">
-  <div class="envoltura pronto-rejilla">
-    <div class="pronto-texto aparece">
-      <h2 id="t-pronto">Próximamente</h2>
-      <p>Después de los dinosaurios, de la historia, de los inventos y del cuerpo humano vendrán más Mochis. El siguiente de la lista todavía está dentro del huevo: es un plan, sin fechas.</p>
-    </div>
-    <ul class="pronto-huevos pronto-huevos-1">
-      <li class="aparece"><span class="huevo-quieto"><img src="img/huevo-azul.webp" width="240" height="240" alt="" loading="lazy" decoding="async"></span><strong><small>Mochi</small> Geografía</strong></li>
-    </ul>
   </div>
 </section>
 
@@ -1019,6 +1115,7 @@ if(t==='oscuro')d.setAttribute('data-theme','dark');else if(t==='claro')d.setAtt
         <li><a href="https://draparla987.github.io/mochi-historia/">Mochi Historia</a></li>
         <li><a href="https://draparla987.github.io/mochi-inventores/">Mochi Inventores</a></li>
         <li><a href="https://draparla987.github.io/mochi-cuerpo-humano/">Mochi Cuerpo humano</a></li>
+        <li><a href="https://draparla987.github.io/mochi-geografia/">Mochi Geografía</a></li>
         <li><a href="#inicio">Volver arriba</a></li>
       </ul>
       <p class="pie-redes">Síguenos en <a href="https://www.youtube.com/@mochigames_es" rel="me">YouTube</a> y en <a href="https://www.instagram.com/mochigames.es/" rel="me">Instagram</a>.</p>

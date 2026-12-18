@@ -26,6 +26,7 @@
   --ocre:#E3A63A;      --ocre-osc:#B67A12;     --ocre-boton:#96590B;
   --anil:#4F7FDB;      --anil-osc:#3559AE;     --anil-boton:#2F56A6;
   --coral:#E0644B;     --coral-osc:#B8442F;    --coral-boton:#B4412C;
+  --turquesa-boton:#137670;
 
   --fondo:#FFF6E6;     --fondo-2:#FDEBD0;      --tarjeta:#FFFFFF;
   --tinta:#2E2A47;     --tinta-suave:#5E5873;  --linea:#EEDDC2;
@@ -97,6 +98,7 @@ button{font:inherit;color:inherit}
 .boton-ocre{--b:var(--ocre-boton);--b-osc:#693C05}
 .boton-anil{--b:var(--anil-boton);--b-osc:#1E3A78}
 .boton-coral{--b:var(--coral-boton);--b-osc:#7A2A1B}
+.boton-turquesa{--b:var(--turquesa-boton);--b-osc:#0B4B47}
 
 /* ---------- cabecera ---------- */
 .cabecera{position:relative;z-index:20;padding-top:max(10px,env(safe-area-inset-top))}
@@ -147,6 +149,7 @@ button{font:inherit;color:inherit}
 .app-chip-ocre{--c:var(--ocre)}
 .app-chip-anil{--c:var(--anil)}
 .app-chip-coral{--c:var(--coral)}
+.app-chip-turquesa{--c:var(--turquesa)}
 /* cinco apps: la quinta va sola en su fila, centrada y del mismo ancho */
 .hero-apps>.app-chip:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 9px)}
 .sellos{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:26px 0 0;padding:0;color:var(--tinta-suave);font-weight:700;font-size:1rem}
@@ -217,6 +220,7 @@ button{font:inherit;color:inherit}
 .app-historia{--app:var(--ocre);--app-osc:color-mix(in srgb,var(--ocre) 55%,var(--linea));border-top:12px solid var(--ocre)}
 .app-inventores{--app:var(--anil);--app-osc:color-mix(in srgb,var(--anil) 55%,var(--linea));border-top:12px solid var(--anil)}
 .app-cuerpo{--app:var(--coral);--app-osc:color-mix(in srgb,var(--coral) 55%,var(--linea));border-top:12px solid var(--coral)}
+.app-geografia{--app:var(--turquesa);--app-osc:color-mix(in srgb,var(--turquesa) 55%,var(--linea));border-top:12px solid var(--turquesa)}
 .app-rejilla{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,4vw,56px);align-items:start}
 .app-nombre{display:flex;align-items:center;gap:16px;margin-bottom:18px}
 .app-nombre img{width:84px;height:84px;border-radius:24px;box-shadow:0 5px 0 var(--app-osc)}
@@ -237,10 +241,10 @@ button{font:inherit;color:inherit}
 .piezas-dinos>.pieza{grid-column:span 2}
 .piezas-dinos>.pieza:nth-child(-n+2){grid-column:span 3}
 .piezas-dinos>.pieza:last-child{grid-column:span 2}
-/* 5 secciones del cuerpo: tres y dos */
-.piezas-cuerpo{grid-template-columns:repeat(6,minmax(0,1fr))}
-.piezas-cuerpo>.pieza{grid-column:span 2}
-.piezas-cuerpo>.pieza:nth-child(n+4){grid-column:span 3}
+/* 5 secciones del cuerpo y de la geografía: tres y dos */
+.piezas-cuerpo,.piezas-geografia{grid-template-columns:repeat(6,minmax(0,1fr))}
+.piezas-cuerpo>.pieza,.piezas-geografia>.pieza{grid-column:span 2}
+.piezas-cuerpo>.pieza:nth-child(n+4),.piezas-geografia>.pieza:nth-child(n+4){grid-column:span 3}
 /* 4 lugares de historia: dos y dos */
 .piezas-historia,.piezas-inventores{grid-template-columns:repeat(2,minmax(0,1fr))}
 .piezas.piezas-historia>.pieza:last-child,.piezas.piezas-inventores>.pieza:last-child{grid-column:auto}
@@ -274,6 +278,7 @@ button{font:inherit;color:inherit}
 .app-historia .pestanas button[aria-selected="true"]{background:var(--ocre-boton)}
 .app-inventores .pestanas button[aria-selected="true"]{background:var(--anil-boton)}
 .app-cuerpo .pestanas button[aria-selected="true"]{background:var(--coral-boton)}
+.app-geografia .pestanas button[aria-selected="true"]{background:var(--turquesa-boton)}
 .pestanas button:focus-visible{border-radius:999px}
 
 /* ---------- el valle (franja ancha) ---------- */
@@ -313,6 +318,8 @@ button{font:inherit;color:inherit}
 .valle-talleres{background:#BFD3F2;box-shadow:0 10px 0 color-mix(in srgb,var(--anil) 60%,var(--linea))}
 .valle-cuerpo{background:#F6CDBE;box-shadow:0 10px 0 color-mix(in srgb,var(--coral) 60%,var(--linea))}
 .valle-cuerpo .paneles{grid-template-columns:repeat(5,1fr)}
+.valle-geografia{background:#CDEFEB;box-shadow:0 10px 0 color-mix(in srgb,var(--turquesa) 60%,var(--linea))}
+.valle-geografia .paneles{grid-template-columns:repeat(5,1fr)}
 .vorgano{filter:drop-shadow(0 0 12px rgba(255,255,255,.85)) drop-shadow(0 10px 6px rgba(60,20,20,.3))}
 .valle-fondo.valle-fondo-mapa,.valle-mapa .valle-fondo{object-position:50% 50%}
 .mapa-dentro{position:absolute;top:0;left:50%;height:100%;aspect-ratio:1344/752;transform:translateX(-50%)}
@@ -453,6 +460,9 @@ button{font:inherit;color:inherit}
 .moviles-4 .movil:nth-child(4){margin-top:52px}
 .moviles-5 .movil{width:clamp(84px,9vw,122px)}
 .moviles-5 .movil:nth-child(5){margin-top:24px}
+.moviles-6{gap:10px}
+.moviles-6 .movil{width:clamp(72px,7.6vw,104px)}
+.moviles-6 .movil:nth-child(6){margin-top:44px}
 .movil-pantalla{position:relative;aspect-ratio:1170/2532;border-radius:clamp(23px,2.9vw,34px);overflow:hidden;background:#DCEFFB}
 .movil-pantalla::before{content:"";position:absolute;top:1.3%;left:50%;width:27%;height:2.5%;border-radius:999px;background:#111;transform:translateX(-50%);z-index:1}
 .movil-pantalla img{width:100%;height:100%;object-fit:cover}
@@ -536,6 +546,7 @@ button{font:inherit;color:inherit}
   .moviles-3 .movil{width:clamp(120px,24vw,210px)}
   .moviles-4 .movil{width:clamp(110px,20vw,180px)}
   .moviles-5 .movil{width:clamp(92px,16vw,150px)}
+  .moviles-6 .movil{width:clamp(80px,13.5vw,132px)}
   .abrir-apps{justify-content:center}
 }
 @media (max-width:1023px) and (min-width:481px){
@@ -547,9 +558,9 @@ button{font:inherit;color:inherit}
   .piezas,.piezas-dinos{grid-template-columns:repeat(2,minmax(0,1fr))}
   .piezas-dinos>.pieza,.piezas-dinos>.pieza:nth-child(-n+2){grid-column:auto}
   .piezas>.pieza:last-child,.piezas-dinos>.pieza:last-child{grid-column:1/-1}
-  .piezas-cuerpo{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .piezas-cuerpo>.pieza,.piezas-cuerpo>.pieza:nth-child(n+4){grid-column:auto}
-  .piezas-cuerpo>.pieza:last-child{grid-column:1/-1}
+  .piezas-cuerpo,.piezas-geografia{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .piezas-cuerpo>.pieza,.piezas-cuerpo>.pieza:nth-child(n+4),.piezas-geografia>.pieza,.piezas-geografia>.pieza:nth-child(n+4){grid-column:auto}
+  .piezas-cuerpo>.pieza:last-child,.piezas-geografia>.pieza:last-child{grid-column:1/-1}
 }
 @media (max-width:860px){
   .hero-rejilla{grid-template-columns:1fr}
@@ -591,11 +602,11 @@ button{font:inherit;color:inherit}
   .valle-paneles{aspect-ratio:1/1}
   .paneles{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:4px}
   .valle-paneles .vdino{left:calc(var(--xm)*1%);bottom:calc(var(--bm)*1%);height:calc(var(--hhm)*1%)}
-  .valle-cuerpo .paneles{grid-template-columns:repeat(6,1fr)}
-  .valle-cuerpo .paneles img{grid-column:span 2}
-  .valle-cuerpo .paneles img:nth-child(n+4){grid-column:span 3}
+  .valle-cuerpo .paneles,.valle-geografia .paneles{grid-template-columns:repeat(6,1fr)}
+  .valle-cuerpo .paneles img,.valle-geografia .paneles img{grid-column:span 2}
+  .valle-cuerpo .paneles img:nth-child(n+4),.valle-geografia .paneles img:nth-child(n+4){grid-column:span 3}
   .app-nombre img{width:64px;height:64px;border-radius:18px}
-  .piezas,.piezas-dinos,.piezas-cuerpo{grid-template-columns:1fr}
+  .piezas,.piezas-dinos,.piezas-cuerpo,.piezas-geografia{grid-template-columns:1fr}
   .huevos{gap:10px}
   .huevos li{padding:14px 6px 16px}
   .huevos strong{font-size:1.02rem}
