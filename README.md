@@ -2,6 +2,8 @@
 
 Página de presentación de Mochi y de sus apps educativas para niños: Mochi Aprende, Mochi Dinosaurios, Mochi Historia, Mochi Inventores, Mochi Cuerpo humano y Mochi Geografía.
 
+`colegios.html` es la página para colegios (mochigames.es/colegios).
+
 Es una web estática: `index.html`, `css/`, `js/`, `img/`, `vid/`, `voz/` y `fonts/`. No necesita compilación ni hace peticiones a otros sitios. Se publica con GitHub Pages.
 
 Para verla en local:

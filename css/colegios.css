@@ -1,0 +1,66 @@
+/* Página para colegios (colegios.html). Usa los colores y las letras de mochi.css. */
+.co-hero{display:grid;grid-template-columns:1fr auto;align-items:center;gap:clamp(12px,4vw,56px);padding-block:clamp(12px,3vw,36px) clamp(28px,4vw,48px)}
+.co-hero h1{margin-bottom:.3em}
+.co-hero img{width:clamp(110px,22vw,260px)}
+.co-bloque{padding-block:clamp(24px,3.6vw,44px)}
+.co-bloque h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:.45em}
+.co-intro{color:var(--tinta-suave);max-width:42em;margin-bottom:1.4em}
+.co-apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.co-app{background:var(--tarjeta);border-radius:24px;overflow:hidden;box-shadow:0 6px 0 var(--linea)}
+.co-app img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.co-app>div{padding:16px 18px 20px}
+.co-app h3{font-size:1.4rem;margin-bottom:.25em}
+.co-app p{font-size:1rem;line-height:1.45}
+.co-app .co-edad{color:var(--tinta-suave);margin-bottom:.5em}
+.co-pasos{max-width:46em;margin:0;padding-left:1.4em}
+.co-pasos li{margin-bottom:.9em;padding-left:.3em}
+.co-pasos li::marker{font:800 1.2em/1 var(--f-titulo);color:var(--enlace)}
+.co-codigos{margin-top:26px;padding:22px clamp(18px,3vw,30px);border-radius:24px;background:var(--fondo-2)}
+.co-codigos h3{font-size:1.35rem;margin-bottom:.7em}
+.co-codigos ul{display:flex;flex-wrap:wrap;gap:16px 12px;list-style:none;margin:0;padding:0}
+.co-codigos .boton{font-size:1.08rem}
+#aviso{min-height:1.6em;margin-top:18px;font-weight:700}
+.co-ideas,.co-datos{margin:0}
+.co-ideas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px clamp(22px,4vw,52px)}
+.co-ideas div:last-child{grid-column:1/-1}
+.co-ideas dt{font:700 1.3rem/1.2 var(--f-titulo);margin-bottom:.2em}
+.co-ideas dt span{font:400 1rem/1.2 var(--f-texto);color:var(--tinta-suave);margin-left:.4em}
+.co-ideas dd,.co-datos dd{margin:0}
+.co-datos div{display:grid;grid-template-columns:11em 1fr;gap:4px 24px;padding:13px 0;border-top:2px solid var(--linea)}
+.co-datos dt{font:700 1.15rem/1.45 var(--f-titulo)}
+.co-datos dd{max-width:46em}
+.solo-papel{display:none}
+.co .pie{padding-block:28px}
+@media (max-width:900px){.co-apps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){
+  .co-imprimir{display:none}
+  .co-apps,.co-ideas,.co-datos div{grid-template-columns:minmax(0,1fr)}
+  .co-hero{grid-template-columns:1fr}
+  .co-hero img{order:-1;width:120px}
+  .co-codigos li,.co-codigos .boton{width:100%}
+}
+@media print{
+  @page{size:A4;margin:12mm 14mm}
+  :root{--fondo:#fff!important;--fondo-2:#fff!important;--tarjeta:#fff!important;--tinta:#2E2A47!important;--tinta-suave:#5E5873!important;--linea:#EEDDC2!important;--enlace:#B8322A!important}
+  body{font-size:9.6pt;line-height:1.4;background:#fff}
+  .envoltura{padding-inline:0;max-width:none}
+  .cabecera,.co-codigos,.saltar{display:none}
+  .solo-papel{display:inline;font-weight:700}
+  .co-hero{padding-block:0 4mm;grid-template-columns:1fr auto}
+  .co-hero h1{font-size:27pt} .co-hero img{width:27mm;order:0}
+  .entrada{font-size:11.5pt;margin-inline:0;max-width:none} .entrada-edad{font-size:10.5pt} .co-hero,.co-hero h1{text-align:left}
+  .co-intro,.co-pasos,.co-datos dd{max-width:none}
+  .co-bloque{padding-block:2.4mm} .co-bloque h2{font-size:16pt;margin-bottom:.3em}
+  .co-intro{margin-bottom:.7em}
+  .co-apps{grid-template-columns:repeat(3,minmax(0,1fr));gap:4mm}
+  .co-app{box-shadow:none;border:1px solid var(--linea);border-radius:4mm;break-inside:avoid}
+  .co-app img{aspect-ratio:16/8.6}
+  .co-app>div{padding:2.5mm 3mm 3mm} .co-app h3{font-size:12pt} .co-app p{font-size:8.6pt}
+  .co-app a{text-decoration:none}
+  .co-pasos li{margin-bottom:.45em}
+  .co-ideas{grid-template-columns:repeat(2,minmax(0,1fr));gap:3mm 8mm} .co-ideas dt{font-size:11.5pt} .co-ideas dt span{font-size:9pt}
+  .co-ideas div,.co-datos div,.co-pasos li{break-inside:avoid}
+  .co-bloque[aria-labelledby=t-ideas]{break-before:page}
+  .co-datos div{grid-template-columns:32mm 1fr;padding:1.7mm 0;border-top-width:1px} .co-datos dt{font-size:10.5pt}
+  .co .pie{padding:3mm 0 0;font-size:8.5pt;background:none}
+}
